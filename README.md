@@ -92,3 +92,11 @@ Verzel-Playwright/
 ## Autor
 
 Pablo Fernando Ramos Martins — Analista de QA.
+
+## Resultado esperado
+
+11 cenários executados, com relatório HTML e prints. Os bugs conhecidos aparecem como falha esperada (`test.fail`).
+
+## Problemas comuns
+
+Se o navegador não estiver instalado, rode `npx playwright install chromium`.
